@@ -1,0 +1,2 @@
+experimento,hidden,drop,n_comp,lr,momentum,wd,batch,epochs,seed,val_acc,val_M1,val_M2,rot,bn,res
+modelo_3,"[256, 256]",0.3,100,0.02,0.9,0.001,32,200,0,0.8750,0.8900,0.4170,10,True,True
