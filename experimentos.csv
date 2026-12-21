@@ -1,0 +1,2 @@
+nombre,config,val_acc,val_M1,val_M2
+baseline_0_ocultas,"{'lr': 0.01, 'mmu': 0.9, 'batch': 16, 'epochs': 100}",0.6499999761581421,0.69875,2.5863710403442384
