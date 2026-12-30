@@ -1,0 +1,19 @@
+{
+  "neurons_hidden": [
+    256,
+    256
+  ],
+  "batch_norm": true,
+  "residual": false,
+  "dropout": 0.0,
+  "momentum": 0.9,
+  "lr": 0.01,
+  "batch_size": 16,
+  "epochs": 100,
+  "label_smoothing": 0.0,
+  "scheduler": null,
+  "flip": 0,
+  "rot": 10,
+  "shift": 4,
+  "blank": 0
+}
