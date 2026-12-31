@@ -1,0 +1,60 @@
+{
+  "base": {
+    "neurons_hidden": [
+      256,
+      256
+    ],
+    "flip": 0,
+    "rot": 10,
+    "shift": 4,
+    "batch_norm": true,
+    "residual": false,
+    "dropout": 0.0,
+    "momentum": 0.9,
+    "lr": 0.01,
+    "batch_size": 16,
+    "epochs": 100,
+    "label_smoothing": 0.0,
+    "scheduler": null,
+    "blank": 0
+  },
+  "combinada": {
+    "neurons_hidden": [
+      256,
+      256
+    ],
+    "flip": 0,
+    "rot": 10,
+    "shift": 4,
+    "batch_norm": true,
+    "residual": false,
+    "dropout": 0.0,
+    "momentum": 0.8,
+    "lr": 0.01,
+    "batch_size": 16,
+    "epochs": 100,
+    "label_smoothing": 0.0,
+    "scheduler": null,
+    "blank": 0
+  },
+  "recomendada": "base",
+  "config_recomendada": {
+    "neurons_hidden": [
+      256,
+      256
+    ],
+    "flip": 0,
+    "rot": 10,
+    "shift": 4,
+    "batch_norm": true,
+    "residual": false,
+    "dropout": 0.0,
+    "momentum": 0.9,
+    "lr": 0.01,
+    "batch_size": 16,
+    "epochs": 100,
+    "label_smoothing": 0.0,
+    "scheduler": null,
+    "blank": 0
+  }
+}
