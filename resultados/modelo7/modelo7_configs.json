@@ -1,0 +1,50 @@
+{
+  "std+mom08+ep100": {
+    "neurons_hidden": [
+      256,
+      256
+    ],
+    "batch_norm": true,
+    "residual": false,
+    "dropout": 0.0,
+    "momentum": 0.8,
+    "lr": 0.01,
+    "batch_size": 16,
+    "epochs": 100,
+    "rot": 10,
+    "shift": 4,
+    "norm": "std"
+  },
+  "mom08+ep200": {
+    "neurons_hidden": [
+      256,
+      256
+    ],
+    "batch_norm": true,
+    "residual": false,
+    "dropout": 0.0,
+    "momentum": 0.8,
+    "lr": 0.01,
+    "batch_size": 16,
+    "epochs": 200,
+    "rot": 10,
+    "shift": 4,
+    "norm": "01"
+  },
+  "std+mom08+ep200": {
+    "neurons_hidden": [
+      256,
+      256
+    ],
+    "batch_norm": true,
+    "residual": false,
+    "dropout": 0.0,
+    "momentum": 0.8,
+    "lr": 0.01,
+    "batch_size": 16,
+    "epochs": 200,
+    "rot": 10,
+    "shift": 4,
+    "norm": "std"
+  }
+}
